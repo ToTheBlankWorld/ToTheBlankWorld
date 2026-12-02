@@ -21,7 +21,7 @@
 
 <div align="center">
 
-<img src="./cards/stack.svg" width="880" alt="Toolkit: Linux, Kali, Bash, Wireshark and ADB; Python, TypeScript, JavaScript, Rust, C and SQL; Next.js, React, Node.js, FastAPI, Flask and Tailwind; Git, GitHub Actions, Docker, Postman and VS Code"/>
+<img src="./cards/stack.svg" width="880" alt="Toolkit: Linux, Kali, Bash, Wireshark and ADB; Python, TypeScript, JavaScript, Rust, C and SQL; Next.js, React, Node.js, FastAPI and Flask; Git, GitHub Actions, Docker, Postman and VS Code"/>
 
 </div>
 
