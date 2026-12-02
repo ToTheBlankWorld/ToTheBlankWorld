@@ -45,7 +45,7 @@
 
 <div align="center">
 
-[**GitHub**](https://github.com/ToTheBlankWorld) &nbsp;·&nbsp; [**Repositories**](https://github.com/ToTheBlankWorld?tab=repositories) &nbsp;·&nbsp; [**Open an issue**](https://github.com/ToTheBlankWorld/ToTheBlankWorld/issues)
+[**GitHub**](https://github.com/ToTheBlankWorld) &nbsp;·&nbsp; [**Repositories**](https://github.com/ToTheBlankWorld?tab=repositories) &nbsp;·&nbsp; [**Avni Studio**](https://www.theavni.studio/) &nbsp;·&nbsp; [**Open an issue**](https://github.com/ToTheBlankWorld/ToTheBlankWorld/issues)
 
 <img src="./cards/footer.svg" width="880" alt="The system is always breakable. The question is whether you understand it first."/>
 
