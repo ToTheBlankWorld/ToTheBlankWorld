@@ -1,0 +1,8 @@
+# local preview artifacts
+.preview.html
+preview-*.png
+c-*.png
+.playwright-mcp/
+
+__pycache__/
+*.pyc
