@@ -1,0 +1,51 @@
+name: Refresh README cards
+
+on:
+  schedule:
+    # every morning, 02:17 UTC (07:47 IST)
+    - cron: "17 2 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/**"
+      - "assets/fonts/**"
+      - ".github/workflows/refresh-readme.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-readme
+  cancel-in-progress: true
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      # The calendar scrape is best effort: if GitHub rate-limits the runner we
+      # still redraw from the last committed data/contributions.json.
+      - name: Scrape the contribution calendar
+        continue-on-error: true
+        run: python scripts/fetch_contributions.py
+
+      - name: Render the cards
+        run: python scripts/render_readme_cards.py
+
+      - name: Commit when something changed
+        run: |
+          if [ -z "$(git status --porcelain)" ]; then
+            echo "Cards are already up to date."
+            exit 0
+          fi
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add cards data/contributions.json
+          git commit -m "chore(readme): redraw cards from the latest contribution data"
+          git push
